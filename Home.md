@@ -1,3 +1,5 @@
+----*PROGRAMACIÓN*------
+
 PARADIGMA DE PROGRAMACIÓN:
 
 -Programación imperativa o por procedimientos:
@@ -36,6 +38,7 @@ Objetos:
 Métodos:
 Encapsulamiento:
 Polimorfismo:
+herencia:
 Block chain:
 Big data:
 Data science:
@@ -57,5 +60,26 @@ CSS:
 Java script:
 Stack Overflow:
 
- 
+Compilación en consola:
+https://www.youtube.com/watch?v=JmZnaF3bkqc 
 
+uso de memoria dinámica 
+A la asignación y posible recuperación de memoria durante la ejecución de un programa y bajo su control, se le llama asignación de memoria dinámica 
+
+
+-uso de memoria estática
+ 
+A la asignación de elementos fijos del programa que es controlada por el compilador se le llama asignación de memoria estática 
+*Define la cantidad de memoria necesaria para un programa
+durante el tiempo de compilación.
+*El tamaño no puede cambiar durante el tiempo de ejecución del
+programa.
+*Algunos lenguajes de programación utilizan la palabra static
+para especificar elementos del programa que deben
+almacenarse en memoria estática.
+*Elementos que residen en memoria estática:
+*Código del programa
+*Las variables definidas en la sección principal del programa, las cuales pueden solo cambiar su contenido no su tamaño.
+*Todas aquellas variables declaradas como estáticas en otras clases o módulos.
+mas información:
+https://ingenieriaticelaya.files.wordpress.com/2014/09/manejo-de-memoria.pdf
