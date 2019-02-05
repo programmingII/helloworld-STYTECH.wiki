@@ -61,7 +61,13 @@ Este paradigma se basa en la declaración de una serie de objetos emisores de ev
 -Stack Overflow:
 
 -Compilación en consola:
-https://www.youtube.com/watch?v=JmZnaF3bkqc 
+https://www.youtube.com/watch?v=JmZnaF3bkqc
+1-creas codigo en block de notas 
+2-abres CMD
+3-ingresas dir desktop (enter)
+4-ingresas cd desktop (enter)
+5-ingresas la direccion de C:\Program Files\Java\jdk1.8.0_201\bin (espacio)+(nombre de doc de codigo) (enter)
+6-ingresas java (espacio) (nobre del doc de codigo) (enter)
 
 -uso de memoria dinámica 
 A la asignación y posible recuperación de memoria durante la ejecución de un programa y bajo su control, se le llama asignación de memoria dinámica 
