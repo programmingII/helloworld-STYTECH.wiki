@@ -89,3 +89,10 @@ almacenarse en memoria estática.
 *Todas aquellas variables declaradas como estáticas en otras clases o módulos.
 mas información:
 https://ingenieriaticelaya.files.wordpress.com/2014/09/manejo-de-memoria.pdf
+
+
+paradigma de programación orientada a objetos 
+Abstracción:
+Polimorfismo:
+Herencia:
+Encapsulamiento:
