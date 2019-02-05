@@ -32,38 +32,38 @@ es el uso de dos o más paradigmas dentro de un programa. El lenguaje Lisp se co
 -Programación reactiva: 
 Este paradigma se basa en la declaración de una serie de objetos emisores de eventos asíncronos y otra serie de objetos que se "suscriben" a los primeros (es decir, quedan a la escucha de la emisión de eventos de estos) y *reaccionan* a los valores que reciben. Es muy común usar la librería Rx de Microsoft (Acrónimo de Reactive Extensions), disponible para múltiples lenguajes de programación.
 
-Abstracción:
-Clases:
-Objetos:
-Métodos:
-Encapsulamiento:
-Polimorfismo:
-herencia:
-Block chain:
-Big data:
-Data science:
-Machine learning:
-Internet of things:
-ABC de programacion:
-4P de software:
-Deep learning:
-IBM:
-UML:
-BPM:
-SRS:
-ERP:
-View:
-Angular: 
-Framework:
-HTML:
-CSS:
-Java script:
-Stack Overflow:
+-Abstracción:
+-Clases:
+-Objetos:
+-Métodos:
+-Encapsulamiento:
+-Polimorfismo:
+-herencia:
+-Block chain:
+-Big data:
+-Data science:
+-Machine learning:
+-Internet of things:
+-ABC de programacion:
+-4P de software:
+-Deep learning:
+-IBM:
+-UML:
+-BPM:
+-SRS:
+-ERP:
+-View:
+-Angular: 
+-Framework:
+-HTML:
+-CSS:
+-Java script:
+-Stack Overflow:
 
-Compilación en consola:
+-Compilación en consola:
 https://www.youtube.com/watch?v=JmZnaF3bkqc 
 
-uso de memoria dinámica 
+-uso de memoria dinámica 
 A la asignación y posible recuperación de memoria durante la ejecución de un programa y bajo su control, se le llama asignación de memoria dinámica 
 
 
